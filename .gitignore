@@ -1,0 +1,40 @@
+# Systemy
+.DS_Store
+Thumbs.db
+
+# Edytory / IDE
+.vscode/
+.idea/
+*.iml
+*.swp
+*~
+
+# Sekrety i konfiguracja lokalna
+**/_private/db.local.php
+**/_private/db.local.php.*
+**/api/config.local.php
+**/api/config.local.php.*
+**/secret.h
+android-app/local.properties
+
+# Logi, backupy, stare testy
+*.log
+*.bak
+*.orig
+test_logi/
+
+# Android / Gradle
+android-app/.gradle/
+android-app/.kotlin/
+android-app/build/
+android-app/app/build/
+android-app/.cxx/
+android-app/captures/
+android-app/app/release/
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Inne pliki tymczasowe
+*.tmp

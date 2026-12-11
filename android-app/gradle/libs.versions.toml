@@ -1,0 +1,13 @@
+[versions]
+androidGradlePlugin = "9.0.1"
+androidxActivity = "1.13.0"
+androidxCore = "1.18.0"
+androidxWork = "2.12.0"
+
+[libraries]
+androidx-activity-ktx = { module = "androidx.activity:activity-ktx", version.ref = "androidxActivity" }
+androidx-core-ktx = { module = "androidx.core:core-ktx", version.ref = "androidxCore" }
+androidx-work-runtime-ktx = { module = "androidx.work:work-runtime-ktx", version.ref = "androidxWork" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "androidGradlePlugin" }

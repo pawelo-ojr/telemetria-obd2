@@ -1,0 +1,4 @@
+# Blokada publicznego dostępu do plików konfiguracyjnych.
+<FilesMatch "^config\.local\.php$">
+    Require all denied
+</FilesMatch>

@@ -1,0 +1,18 @@
+# ---------------------------------------------------------------------------
+# local.properties – konfiguracja lokalna Android Studio / Gradle.
+#
+# Ten plik jest ignorowany przez Git. Utwórz lokalnie `local.properties`
+# na podstawie tego szablonu i uzupełnij wartości.
+#
+# sdk.dir zwykle ustawia Android Studio automatycznie. Jeśli nie, podaj
+# ścieżkę do Android SDK, np.:
+#   sdk.dir=/home/twoj-user/Android/Sdk
+#   sdk.dir=C\:\\Users\\twoj-user\\AppData\\Local\\Android\\Sdk
+# ---------------------------------------------------------------------------
+
+# Korzeń strony (bez /api/ i bez api/mobile_updates.php).
+OBD_BASE_URL=https://example.com
+
+# Token aplikacji mobilnej – ten sam co MOBILE_APP_TOKEN w
+# backend/public/_private/db.local.php.
+OBD_APP_TOKEN=CHANGE_ME_TOKEN

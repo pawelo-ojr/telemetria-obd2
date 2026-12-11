@@ -1,0 +1,590 @@
+/* style.css – wygląd inspirowany szablonem Bootstrap 5.3 */
+
+:root {
+    --app-bg: #F6EFE6;
+    --app-primary: #4E494B;
+    --app-accent: #C59577;
+    --app-secondary: #8D6E65;
+
+    /* Nadpisania zmiennych Bootstrapa 5.3 */
+    --bs-primary: #4E494B;
+    --bs-primary-rgb: 78, 73, 75;
+    --bs-secondary-rgb: 141, 110, 101;
+    --bs-link-color: #8D6E65;
+    --bs-link-color-rgb: 141, 110, 101;
+    --bs-link-hover-color: #4E494B;
+    --bs-link-hover-color-rgb: 78, 73, 75;
+}
+
+body {
+    background-color: var(--app-bg);
+}
+
+::selection {
+    background-color: rgba(197, 149, 119, .35);
+}
+
+/* Kompaktowy navbar przyklejony do góry */
+.app-navbar {
+    min-height: 44px;
+    font-size: 15px;
+    border-bottom: 2px solid var(--app-accent);
+}
+
+.app-navbar .navbar-brand {
+    font-size: 1.1rem;
+}
+
+.app-navbar .nav-link {
+    padding-top: .35rem;
+    padding-bottom: .35rem;
+}
+
+.app-navbar .nav-link.active {
+    font-weight: 600;
+    box-shadow: inset 0 -2px 0 var(--app-accent);
+}
+
+/* Odstęp pod navbarem fixed-top */
+.app-main {
+    padding-top: 4.25rem;
+}
+
+/* Panele i karty – ramka w chłodnym brązie */
+.card {
+    background-color: #fff;
+    border: 1px solid var(--app-secondary);
+    border-radius: .25rem;
+    box-shadow: none;
+    transition: none;
+}
+
+.card-header {
+    background-color: rgba(141, 110, 101, .12);
+    border-bottom: 1px solid var(--app-secondary);
+    font-weight: 600;
+}
+
+.section-panel {
+    padding: 1.5rem;
+    background-color: #fff;
+    border: 1px solid var(--app-secondary);
+    border-radius: .25rem;
+}
+
+/* Tabele */
+.table thead th {
+    background-color: rgba(141, 110, 101, .12);
+    border-bottom-color: var(--app-secondary);
+    white-space: nowrap;
+}
+
+/* Przyciski */
+.btn-primary {
+    --bs-btn-bg: var(--app-primary);
+    --bs-btn-border-color: var(--app-primary);
+    --bs-btn-hover-bg: var(--app-secondary);
+    --bs-btn-hover-border-color: var(--app-secondary);
+    --bs-btn-active-bg: #3d393b;
+    --bs-btn-active-border-color: #3d393b;
+    --bs-btn-disabled-bg: var(--app-primary);
+    --bs-btn-disabled-border-color: var(--app-primary);
+    --bs-btn-focus-shadow-rgb: 197, 149, 119;
+}
+
+.btn-outline-primary {
+    --bs-btn-color: var(--app-secondary);
+    --bs-btn-border-color: var(--app-secondary);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: var(--app-primary);
+    --bs-btn-hover-border-color: var(--app-primary);
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: var(--app-primary);
+    --bs-btn-active-border-color: var(--app-primary);
+    --bs-btn-disabled-color: var(--app-secondary);
+    --bs-btn-disabled-border-color: var(--app-secondary);
+    --bs-btn-focus-shadow-rgb: 197, 149, 119;
+}
+
+.btn-secondary {
+    --bs-btn-bg: var(--app-secondary);
+    --bs-btn-border-color: var(--app-secondary);
+    --bs-btn-hover-bg: var(--app-primary);
+    --bs-btn-hover-border-color: var(--app-primary);
+    --bs-btn-active-bg: #3d393b;
+    --bs-btn-active-border-color: #3d393b;
+    --bs-btn-focus-shadow-rgb: 197, 149, 119;
+}
+
+/* Pola formularzy */
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--app-accent);
+    box-shadow: 0 0 0 .25rem rgba(197, 149, 119, .25);
+}
+
+.form-check-input:checked {
+    background-color: var(--app-primary);
+    border-color: var(--app-primary);
+}
+
+.form-check-input:focus {
+    border-color: var(--app-accent);
+    box-shadow: 0 0 0 .25rem rgba(197, 149, 119, .25);
+}
+
+/* Pasek wyboru trasy i filtry */
+.trip-toolbar {
+    overflow: hidden;
+}
+
+.trip-toolbar-main {
+    box-sizing: border-box;
+    padding: 16px 20px 12px;
+}
+
+.trip-toolbar-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 8px 24px;
+}
+
+.trip-toolbar-field {
+    flex: 1 1 auto;
+    min-width: 0;
+    max-width: 760px;
+}
+
+.trip-toolbar-controls {
+    display: flex;
+    gap: 8px;
+    width: 100%;
+}
+
+.trip-toolbar-controls .form-select {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.trip-toolbar-controls .btn {
+    flex: 0 0 auto;
+}
+
+.trip-toolbar-main .form-label {
+    font-size: .72rem;
+    font-weight: 600;
+    letter-spacing: .05em;
+    text-transform: uppercase;
+    color: var(--app-secondary);
+}
+
+.trip-toolbar-status {
+    flex: 1 1 220px;
+    min-width: 0;
+    padding-bottom: 2px;
+    font-size: .85rem;
+    line-height: 1.35;
+    color: var(--app-secondary);
+}
+
+@media (max-width: 1199.98px) {
+    .trip-toolbar-status {
+        flex-basis: 100%;
+        padding-bottom: 0;
+    }
+}
+
+.trip-filters {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 14px 20px 16px;
+    background-color: rgba(141, 110, 101, .07);
+    border: 0;
+    border-top: 1px solid rgba(141, 110, 101, .3);
+}
+
+.trip-filters-title {
+    display: block;
+    margin-bottom: 8px;
+    font-size: .72rem;
+    font-weight: 600;
+    letter-spacing: .05em;
+    text-transform: uppercase;
+    color: var(--app-secondary);
+}
+
+.trip-filters-list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 20px;
+}
+
+.trip-filters-list .form-check {
+    min-width: 0;
+    margin: 0;
+}
+
+.trip-filters .form-check-label {
+    font-size: .8rem;
+}
+
+/* Przełącznik widoków telemetrii */
+.telemetry-tabs {
+    border-bottom: 1px solid rgba(141, 110, 101, .3);
+    padding-bottom: .5rem;
+}
+
+.telemetry-tabs .nav-pills {
+    gap: .5rem;
+}
+
+.telemetry-tabs .nav-link {
+    padding: .4rem .9rem;
+    color: var(--app-secondary);
+    font-size: .85rem;
+    font-weight: 600;
+    border: 1px solid transparent;
+    border-radius: .25rem;
+}
+
+.telemetry-tabs .nav-link:hover {
+    color: var(--app-primary);
+    background-color: rgba(141, 110, 101, .1);
+}
+
+.telemetry-tabs .nav-link.active {
+    color: #fff;
+    background-color: var(--app-primary);
+}
+
+/* Filtry i ręczny wybór tras w widoku zbiorczym */
+.overview-threshold {
+    display: flex;
+    align-items: center;
+    gap: .4rem;
+}
+
+.overview-threshold label {
+    margin: 0;
+    font-size: .8rem;
+    white-space: nowrap;
+}
+
+.overview-threshold .form-control {
+    width: 92px;
+}
+
+.overview-picker {
+    background-color: rgba(141, 110, 101, .04);
+}
+
+.overview-picker-hint {
+    margin: -.1rem 0 .65rem;
+    font-size: .78rem;
+    color: var(--app-secondary);
+}
+
+.overview-picker-details {
+    max-width: 720px;
+}
+
+.overview-picker-details > summary {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    width: fit-content;
+    padding: .4rem .75rem;
+    font-size: .82rem;
+    font-weight: 600;
+    color: var(--app-primary);
+    cursor: pointer;
+    list-style: none;
+    background-color: #fff;
+    border: 1px solid rgba(141, 110, 101, .4);
+    border-radius: .25rem;
+}
+
+.overview-picker-details > summary::-webkit-details-marker {
+    display: none;
+}
+
+.overview-picker-details > summary::before {
+    content: "▸";
+    font-size: .75rem;
+    color: var(--app-secondary);
+}
+
+.overview-picker-details[open] > summary::before {
+    content: "▾";
+}
+
+.overview-picker-count {
+    font-weight: 400;
+    color: var(--app-secondary);
+}
+
+.overview-picker-list {
+    max-height: 280px;
+    margin-top: .5rem;
+    padding: .4rem .75rem;
+    overflow-y: auto;
+    background-color: #fff;
+    border: 1px solid rgba(141, 110, 101, .4);
+    border-radius: .25rem;
+}
+
+.overview-picker-option {
+    margin: 0;
+    padding: .2rem 0 .2rem 1.5em;
+}
+
+.overview-picker-option .form-check-label {
+    font-size: .82rem;
+    cursor: pointer;
+}
+
+.overview-picker-empty {
+    margin: .35rem 0;
+    font-size: .82rem;
+    color: var(--app-secondary);
+}
+
+.overview-picker-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .35rem;
+    margin-top: .65rem;
+}
+
+.overview-picker-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    padding: .15rem .35rem .15rem .55rem;
+    font-size: .78rem;
+    color: var(--app-primary);
+    background-color: rgba(197, 149, 119, .18);
+    border: 1px solid rgba(141, 110, 101, .35);
+    border-radius: 1rem;
+}
+
+.overview-picker-chip-remove {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.15rem;
+    height: 1.15rem;
+    padding: 0;
+    font-size: .95rem;
+    line-height: 1;
+    color: var(--app-secondary);
+    background: transparent;
+    border: 0;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.overview-picker-chip-remove:hover,
+.overview-picker-chip-remove:focus-visible {
+    color: #fff;
+    background-color: var(--app-primary);
+}
+
+.overview-picker-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    margin-top: .75rem;
+}
+
+@media (max-width: 575.98px) {
+    .overview-threshold {
+        flex: 1 1 100%;
+        justify-content: space-between;
+    }
+
+    .overview-threshold .form-control {
+        width: 110px;
+    }
+
+    .overview-picker-actions .btn {
+        flex: 1 1 100%;
+    }
+}
+
+/* Paginacja DataTables / Bootstrapa */
+.pagination {
+    --bs-pagination-color: var(--app-secondary);
+    --bs-pagination-hover-color: var(--app-primary);
+    --bs-pagination-active-bg: var(--app-primary);
+    --bs-pagination-active-border-color: var(--app-primary);
+    --bs-pagination-focus-color: var(--app-primary);
+    --bs-pagination-focus-box-shadow: 0 0 0 .25rem rgba(197, 149, 119, .25);
+}
+
+/* Stopka */
+.page-footer {
+    padding: .4rem 0;
+    font-size: 11px;
+    color: var(--app-secondary);
+    background-color: rgba(141, 110, 101, .08);
+    border-top: 1px solid var(--app-secondary);
+}
+
+/* Panel telemetrii — tabela KPI */
+.kpi-table {
+    table-layout: fixed;
+}
+
+.kpi-table thead th {
+    padding: .45rem 1rem;
+    font-size: .7rem;
+    font-weight: 600;
+    letter-spacing: .05em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    color: var(--app-secondary);
+    background-color: rgba(141, 110, 101, .06);
+    border-bottom: 1px solid rgba(141, 110, 101, .3);
+}
+
+.kpi-table tbody th,
+.kpi-table tbody td {
+    padding: .55rem 1rem;
+    vertical-align: middle;
+    border-bottom: 1px solid rgba(141, 110, 101, .16);
+}
+
+.kpi-table tbody tr:last-child th,
+.kpi-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.kpi-table-name {
+    width: 34%;
+    font-weight: 600;
+    color: var(--app-primary);
+}
+
+.kpi-table-value {
+    width: 24%;
+    font-size: 1.05rem;
+    font-weight: 700;
+    line-height: 1.3;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+    color: var(--app-primary);
+}
+
+.kpi-table-sub {
+    width: 42%;
+    font-size: .78rem;
+    color: var(--app-secondary);
+}
+
+@media (max-width: 575.98px) {
+    .kpi-table thead {
+        display: none;
+    }
+
+    .kpi-table tbody {
+        display: block;
+    }
+
+    .kpi-table tbody tr {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        grid-template-areas:
+            "name value"
+            "name sub";
+        gap: .1rem .75rem;
+        padding: .6rem 1rem;
+        border-bottom: 1px solid rgba(141, 110, 101, .16);
+    }
+
+    .kpi-table tbody tr:last-child {
+        border-bottom: 0;
+    }
+
+    .kpi-table tbody th,
+    .kpi-table tbody td {
+        display: block;
+        width: auto;
+        padding: 0;
+        border: 0;
+        text-align: right;
+    }
+
+    .kpi-table tbody .kpi-table-name {
+        grid-area: name;
+        align-self: center;
+        text-align: left;
+    }
+
+    .kpi-table-value {
+        grid-area: value;
+    }
+
+    .kpi-table-sub {
+        grid-area: sub;
+    }
+}
+
+.chart-box {
+    position: relative;
+    height: 320px;
+}
+
+.chart-box-lg {
+    height: 380px;
+}
+
+.chart-card-fill {
+    display: flex;
+    flex-direction: column;
+}
+
+.chart-card-fill .card-body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+}
+
+.chart-box.chart-box-fill {
+    position: relative;
+    flex: 1 1 auto;
+    width: 100%;
+    height: auto;
+    max-height: none;
+    min-height: 300px;
+}
+
+.chart-empty {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 220px;
+    padding: 1rem;
+    border: 1px dashed var(--app-secondary);
+    border-radius: .25rem;
+    color: var(--app-secondary);
+    font-size: .9rem;
+    text-align: center;
+}
+
+.chart-empty[hidden],
+.chart-box[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 575.98px) {
+    .chart-box {
+        height: 260px;
+    }
+
+    .chart-box-lg {
+        height: 300px;
+    }
+}

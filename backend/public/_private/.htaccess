@@ -1,0 +1,12 @@
+# Blokada publicznego dostępu do katalogu z sekretami.
+# Plik db.local.php ma rozszerzenie .php, więc nawet bez tej blokady
+# serwer wykona go zamiast pokazać źródło.
+Options -Indexes
+
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+</IfModule>

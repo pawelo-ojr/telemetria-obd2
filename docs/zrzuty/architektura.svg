@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 390" width="100%" height="100%" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0369a1" />
+    </marker>
+    <marker id="arrow-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#4338ca" />
+    </marker>
+    <marker id="arrow-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#6d28d9" />
+    </marker>
+  </defs>
+
+  <!-- Tło i obramowanie -->
+  <rect x="2" y="2" width="996" height="386" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2" />
+
+  <!-- Nagłówek -->
+  <text x="35" y="36" font-size="18" font-weight="700" fill="#0f172a">Architektura systemu telemetrii OBD-II</text>
+  <text x="35" y="56" font-size="12" fill="#475569">Trzywarstwowy przepływ danych: rejestracja offline  •  synchronizacja HTTPS  •  panel WWW i powiadomienia Android</text>
+
+  <!-- WARSTWA 1: ESP32-C6 + CAN -->
+  <rect x="35" y="159" width="220" height="132" rx="10" fill="#ffffff" stroke="#16a34a" stroke-width="2" />
+  <rect x="43" y="167" width="204" height="28" rx="6" fill="#15803d" />
+  <text x="145" y="185" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">ESP32-C6 + CAN</text>
+
+  <rect x="47" y="203" width="196" height="24" rx="5" fill="#f0fdf4" stroke="#86efac" stroke-width="1.2" />
+  <text x="145" y="219" text-anchor="middle" font-size="11" font-weight="600" fill="#166534">Odczyt OBD-II (1 Hz)</text>
+
+  <rect x="47" y="232" width="196" height="24" rx="5" fill="#f0fdf4" stroke="#86efac" stroke-width="1.2" />
+  <text x="145" y="248" text-anchor="middle" font-size="11" font-weight="600" fill="#166534">Bufor CSV w LittleFS</text>
+
+  <rect x="47" y="261" width="196" height="24" rx="5" fill="#f0fdf4" stroke="#86efac" stroke-width="1.2" />
+  <text x="145" y="277" text-anchor="middle" font-size="11" font-weight="600" fill="#166534">Tryb offline (bez SIM)</text>
+
+  <!-- Połączenie A -> B -->
+  <line x1="255" y1="225" x2="386" y2="225" stroke="#0369a1" stroke-width="2.5" marker-end="url(#arrow-blue)" />
+  <text x="321" y="203" text-anchor="middle" font-size="11" font-weight="700" fill="#0369a1">Wi-Fi</text>
+  <text x="321" y="217" text-anchor="middle" font-size="10.5" font-weight="600" fill="#334155">HTTPS POST</text>
+
+  <!-- WARSTWA 2: BACKEND PHP + MYSQL -->
+  <rect x="390" y="159" width="220" height="132" rx="10" fill="#ffffff" stroke="#0284c7" stroke-width="2" />
+  <rect x="398" y="167" width="204" height="28" rx="6" fill="#0369a1" />
+  <text x="500" y="185" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">BACKEND PHP + MYSQL</text>
+
+  <rect x="402" y="203" width="196" height="24" rx="5" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="1.2" />
+  <text x="500" y="219" text-anchor="middle" font-size="11" font-weight="600" fill="#075985">Walidacja i zapis CSV</text>
+
+  <rect x="402" y="232" width="196" height="24" rx="5" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="1.2" />
+  <text x="500" y="248" text-anchor="middle" font-size="11" font-weight="600" fill="#075985">Filtrowanie tras</text>
+
+  <rect x="402" y="261" width="196" height="24" rx="5" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="1.2" />
+  <text x="500" y="277" text-anchor="middle" font-size="11" font-weight="600" fill="#075985">Agregacja i API JSON</text>
+
+  <!-- Połączenie B -> C -->
+  <path d="M 610 200 L 624 200 Q 634 200 634 190 L 634 158 Q 634 148 644 148 L 741 148" fill="none" stroke="#4338ca" stroke-width="2.5" marker-end="url(#arrow-indigo)" />
+  <text x="688" y="139" text-anchor="middle" font-size="11" font-weight="700" fill="#4338ca">HTTPS / HTML</text>
+
+  <!-- Połączenie B -> D -->
+  <path d="M 610 250 L 624 250 Q 634 250 634 260 L 634 292 Q 634 302 644 302 L 741 302" fill="none" stroke="#6d28d9" stroke-width="2.5" marker-end="url(#arrow-purple)" />
+  <text x="688" y="280" text-anchor="middle" font-size="11" font-weight="700" fill="#6d28d9">REST JSON</text>
+  <text x="688" y="294" text-anchor="middle" font-size="10" font-weight="600" fill="#475569">X-App-Token</text>
+
+  <!-- WARSTWA 3A: PANEL WWW -->
+  <rect x="745" y="82" width="220" height="132" rx="10" fill="#ffffff" stroke="#4f46e5" stroke-width="2" />
+  <rect x="753" y="90" width="204" height="28" rx="6" fill="#4338ca" />
+  <text x="855" y="108" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">PANEL WWW</text>
+
+  <rect x="757" y="126" width="196" height="24" rx="5" fill="#eef2ff" stroke="#a5b4fc" stroke-width="1.2" />
+  <text x="855" y="142" text-anchor="middle" font-size="11" font-weight="600" fill="#3730a3">HTML / JS + Chart.js</text>
+
+  <rect x="757" y="155" width="196" height="24" rx="5" fill="#eef2ff" stroke="#a5b4fc" stroke-width="1.2" />
+  <text x="855" y="171" text-anchor="middle" font-size="11" font-weight="600" fill="#3730a3">Wykresy przejazdów</text>
+
+  <rect x="757" y="184" width="196" height="24" rx="5" fill="#eef2ff" stroke="#a5b4fc" stroke-width="1.2" />
+  <text x="855" y="200" text-anchor="middle" font-size="11" font-weight="600" fill="#3730a3">Linki ?trip=ID</text>
+
+  <!-- WARSTWA 3B: APLIKACJA ANDROID -->
+  <rect x="745" y="236" width="220" height="132" rx="10" fill="#ffffff" stroke="#7c3aed" stroke-width="2" />
+  <rect x="753" y="244" width="204" height="28" rx="6" fill="#6d28d9" />
+  <text x="855" y="262" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">APLIKACJA ANDROID</text>
+
+  <rect x="757" y="280" width="196" height="24" rx="5" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.2" />
+  <text x="855" y="296" text-anchor="middle" font-size="11" font-weight="600" fill="#5b21b6">Kotlin + WorkManager</text>
+
+  <rect x="757" y="309" width="196" height="24" rx="5" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.2" />
+  <text x="855" y="325" text-anchor="middle" font-size="11" font-weight="600" fill="#5b21b6">Cykl w tle (15 min)</text>
+
+  <rect x="757" y="338" width="196" height="24" rx="5" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.2" />
+  <text x="855" y="354" text-anchor="middle" font-size="11" font-weight="600" fill="#5b21b6">Alerty i powiadomienia</text>
+</svg>

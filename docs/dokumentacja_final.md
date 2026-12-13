@@ -1,6 +1,6 @@
 # System telemetrii i monitorowania parametrów pojazdu OBD-II
 
-**Autor:** Paweł Ojrzanowski 
+**Autor:** Paweł Ojrzanowski<br>
 **Kierunek:** Telekomunikacja i Technologie Internetu Rzeczy, semestr V,  Politechnika Bydgoska  
 **Przedmiot:** Telemetria - projekt  
 **Repozytorium GitHub:** [https://github.com/pawelo-ojr/telemetria-obd2](https://github.com/pawelo-ojr/telemetria-obd2)  
@@ -19,12 +19,8 @@ Celem projektu było zaprojektowanie i wdrożenie kompletnego, niskokosztowego s
 
 System składa się z trzech współpracujących ze sobą warstw połączonych przez interfejs HTTP/HTTPS:
 
-```mermaid
-flowchart LR
-    A[ESP32-C6 + CAN<br/>Odczyt OBD-II 1 Hz<br/>Bufor CSV w LittleFS] -->|Wi-Fi / HTTPS POST| B[Backend PHP + MySQL<br/>Walidacja i zapis<br/>Filtrowanie tras]
-    B --> C[Panel WWW<br/>HTML/JS + Chart.js<br/>Wykresy i linki ?trip=ID]
-    B -->|REST JSON<br/>X-App-Token| D[Aplikacja Android<br/>Kotlin + WorkManager<br/>Alerty i powiadomienia]
-```
+![Architektura systemu telemetrii OBD-II](zrzuty/architektura.svg)  
+*Schemat architektury i przepływu danych między modułem ESP32-C6, serwerem PHP + MySQL, panelem WWW oraz aplikacją Android.*
 
 | Warstwa | Technologie i komponenty | Główne zadanie |
 | :--- | :--- | :--- |
@@ -38,7 +34,8 @@ flowchart LR
 
 Warstwa sprzętowa opiera się na mikrokontrolerze **ESP32-C6** (korzystającym ze sprzętowego kontrolera **TWAI / CAN**) połączonym z magistralą **OBD-II (ISO 15765-4, 500 kbps)** za pośrednictwem transceivera **SN65HVD230** pracującego z logiką **3,3 V**.
 
-![Schemat połączeń sprzętowych — Moduł telemetrii OBD-II](schemat-polaczen.svg)
+![Schemat połączeń sprzętowych — Moduł telemetrii OBD-II](zrzuty/schemat-polaczen.svg)  
+*Schemat połączeń magistrali CAN (`OBD-II` ↔ `SN65HVD230` ↔ `ESP32-C6`) oraz toru zasilania po zapłonie (`+12V ACC` → `5 V USB`).*
 
 ### Zestawienie połączeń
 
@@ -90,8 +87,11 @@ Warstwa sprzętowa opiera się na mikrokontrolerze **ESP32-C6** (korzystającym 
 
 System został przetestowany w codziennej eksploatacji w samochodzie Seat Ibiza 1.2 (2014). Zweryfikowano poprawność zapisu bufora w pamięci Flash, bezbłędne dosłanie plików po powrocie w zasięg Wi-Fi, prezentację wykresów w panelu WWW oraz dostarczanie powiadomień wraz z przekierowaniem do wybranej trasy na fizycznym urządzeniu z systemem Android.
 
+![Panel WWW — wybór trasy i tabela podsumowania przejazdu](zrzuty/wykresy_1.png)  
+*Widok główny panelu WWW dla przykładowej trasy (`?trip=94`): wybór i filtrowanie przejazdów oraz tabela podsumowania jazdy (dystans 9,31 km, czas jazdy/postoju 15:07 / 05:33, śr. prędkość w ruchu 37,0 km/h, maks. prędkość 79 km/h, czas nagrzewania do 85°C: 04:20).*
+
 ![Panel WWW — przebieg prędkości i obrotów silnika w czasie](zrzuty/wykresy_2.png)  
-*Przebieg przykładowej trasy w panelu WWW: wykres czasowy prędkości pojazdu oraz obrotów silnika (RPM).*
+*Przebieg tej samej trasy w panelu WWW: wykres czasowy prędkości pojazdu oraz obrotów silnika (RPM).*
 
 ![Panel WWW — struktura jazdy, rozkład biegów i krzywa nagrzewania silnika](zrzuty/wykresy_3.png)  
 *Analiza tej samej trasy (`?trip=94`): struktura jazdy (ecodriving), rozkład biegów i obciążenia oraz krzywa nagrzewania płynu chłodniczego z linią odniesienia 85°C.*

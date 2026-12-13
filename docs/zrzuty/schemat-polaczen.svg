@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 490" width="100%" height="100%" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#ea580c" />
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#16a34a" />
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563eb" />
+    </marker>
+    <marker id="arrow-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#7c3aed" />
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#dc2626" />
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0f172a" />
+    </marker>
+  </defs>
+
+  
+  <rect x="2" y="2" width="996" height="486" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2" />
+
+  
+  <text x="35" y="36" font-size="18" font-weight="700" fill="#0f172a">Schemat połączeń sprzętowych — Moduł telemetrii OBD-II</text>
+  <text x="35" y="56" font-size="12" fill="#475569">Magistrala CAN (ISO 15765-4, 500 kbps)  •  Logika 3,3 V  •  Zasilanie po zapłonie z instalacji radia</text>
+
+  
+  <rect x="35" y="88" width="215" height="200" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2" />
+  <rect x="43" y="96" width="199" height="30" rx="6" fill="#1e293b" />
+  <text x="142.5" y="116" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">ZŁĄCZE OBD-II (16-PIN)</text>
+
+  
+  <rect x="50" y="143" width="54" height="22" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="1" />
+  <text x="77" y="158" text-anchor="middle" font-size="11" font-weight="700" fill="#9a3412">Pin 6</text>
+  <text x="238" y="158" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">CAN_H</text>
+
+  <rect x="50" y="183" width="54" height="22" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="1" />
+  <text x="77" y="198" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">Pin 14</text>
+  <text x="238" y="198" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">CAN_L</text>
+
+  <rect x="50" y="223" width="54" height="22" rx="4" fill="#e2e8f0" stroke="#475569" stroke-width="1" />
+  <text x="77" y="238" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">Pin 4/5</text>
+  <text x="238" y="238" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">GND (Masa)</text>
+
+  <text x="142.5" y="274" text-anchor="middle" font-size="10.5" fill="#64748b">Pin 16 (+12V) niepodłączony</text>
+
+  
+  <line x1="254" y1="154" x2="361" y2="154" stroke="#ea580c" stroke-width="2.5" marker-start="url(#arrow-orange)" marker-end="url(#arrow-orange)" />
+  <text x="307.5" y="147" text-anchor="middle" font-size="11" font-weight="700" fill="#c2410c">CAN_H</text>
+
+  <line x1="254" y1="194" x2="361" y2="194" stroke="#16a34a" stroke-width="2.5" marker-start="url(#arrow-green)" marker-end="url(#arrow-green)" />
+  <text x="307.5" y="187" text-anchor="middle" font-size="11" font-weight="700" fill="#15803d">CAN_L</text>
+
+  <line x1="250" y1="234" x2="365" y2="234" stroke="#334155" stroke-width="2.5" />
+  <text x="307.5" y="227" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">GND</text>
+
+  
+  <rect x="365" y="88" width="230" height="200" rx="10" fill="#ffffff" stroke="#0284c7" stroke-width="2" />
+  <rect x="373" y="96" width="214" height="30" rx="6" fill="#0369a1" />
+  <text x="480" y="116" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">TRANSCEIVER SN65HVD230</text>
+
+  
+  <text x="377" y="158" font-size="12" font-weight="600" fill="#0f172a">CANH</text>
+  <text x="377" y="198" font-size="12" font-weight="600" fill="#0f172a">CANL</text>
+  <text x="377" y="238" font-size="12" font-weight="600" fill="#0f172a">GND</text>
+
+  
+  <line x1="480" y1="136" x2="480" y2="276" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4" />
+
+  
+  <text x="583" y="158" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">CTX (TX)</text>
+  <text x="583" y="198" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">CRX (RX)</text>
+  <text x="583" y="238" text-anchor="end" font-size="12" font-weight="600" fill="#dc2626">VCC (3.3V)</text>
+  <text x="583" y="272" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">GND</text>
+
+  
+  <rect x="355" y="298" width="250" height="40" rx="6" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5" />
+  <text x="480" y="315" text-anchor="middle" font-size="11" font-weight="700" fill="#92400e">Wylutowany rezystor terminujący 120 Ω</text>
+  <text x="480" y="330" text-anchor="middle" font-size="10" fill="#b45309">(węzeł pośredni — terminacja jest w pojeździe)</text>
+
+  
+  
+  <line x1="705" y1="154" x2="599" y2="154" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arrow-blue)" />
+  <text x="650" y="147" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8">TX (3.3V)</text>
+
+  
+  <line x1="595" y1="194" x2="701" y2="194" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#arrow-purple)" />
+  <text x="650" y="187" text-anchor="middle" font-size="11" font-weight="700" fill="#6d28d9">RX (3.3V)</text>
+
+  
+  <line x1="705" y1="234" x2="599" y2="234" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrow-red)" />
+  <text x="650" y="227" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">3.3V</text>
+
+  
+  <line x1="595" y1="268" x2="705" y2="268" stroke="#334155" stroke-width="2.5" />
+  <text x="650" y="261" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">GND</text>
+
+  
+  <rect x="705" y="88" width="215" height="200" rx="10" fill="#ffffff" stroke="#16a34a" stroke-width="2" />
+  <rect x="713" y="96" width="199" height="30" rx="6" fill="#15803d" />
+  <text x="812.5" y="116" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">ESP32-C6 (3.3V)</text>
+
+  
+  <text x="717" y="158" font-size="11.5" font-weight="700" fill="#1d4ed8">GPIO5 <tspan font-weight="400" fill="#334155">(TX)</tspan></text>
+  <text x="717" y="198" font-size="11.5" font-weight="700" fill="#6d28d9">GPIO4 <tspan font-weight="400" fill="#334155">(RX)</tspan></text>
+  <text x="717" y="238" font-size="11.5" font-weight="700" fill="#dc2626">3V3 <tspan font-weight="400" fill="#334155">(Out)</tspan></text>
+  <text x="717" y="272" font-size="11.5" font-weight="600" fill="#0f172a">GND</text>
+
+  
+  <rect x="822" y="140" width="86" height="24" rx="5" fill="#f0fdf4" stroke="#86efac" stroke-width="1.2" />
+  <text x="865" y="156" text-anchor="middle" font-size="10.5" font-weight="600" fill="#166534">TWAI (CAN)</text>
+
+  <rect x="822" y="174" width="86" height="24" rx="5" fill="#f0fdf4" stroke="#86efac" stroke-width="1.2" />
+  <text x="865" y="190" text-anchor="middle" font-size="10.5" font-weight="600" fill="#166534">LittleFS (CSV)</text>
+
+  <rect x="822" y="208" width="86" height="24" rx="5" fill="#f0fdf4" stroke="#86efac" stroke-width="1.2" />
+  <text x="865" y="224" text-anchor="middle" font-size="10.5" font-weight="600" fill="#166534">Wi-Fi HTTPS</text>
+
+  
+  <line x1="920" y1="220" x2="982" y2="220" stroke="#0f172a" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arrow-slate)" />
+  <text x="952" y="203" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">HTTPS</text>
+  <text x="952" y="214" text-anchor="middle" font-size="9.5" fill="#475569">POST</text>
+
+  
+  <rect x="35" y="368" width="245" height="82" rx="10" fill="#fff1f2" stroke="#e11d48" stroke-width="2" />
+  <text x="157.5" y="393" text-anchor="middle" font-size="12.5" font-weight="700" fill="#9f1239">Instalacja radia (+12V ACC)</text>
+  <text x="157.5" y="413" text-anchor="middle" font-size="11" fill="#881337">Zasilanie aktywne po przekręceniu</text>
+  <text x="157.5" y="429" text-anchor="middle" font-size="11" fill="#881337">kluczyka (brak poboru na postoju)</text>
+
+  
+  <line x1="280" y1="409" x2="361" y2="409" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrow-red)" />
+  <text x="320.5" y="401" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">+12V DC</text>
+
+  <rect x="365" y="368" width="245" height="82" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="2" />
+  <text x="487.5" y="393" text-anchor="middle" font-size="12.5" font-weight="700" fill="#9a3412">Adapter USB (12V → 5V)</text>
+  <text x="487.5" y="413" text-anchor="middle" font-size="11" fill="#7c2d12">Gniazdo zapalniczki podłączone</text>
+  <text x="487.5" y="429" text-anchor="middle" font-size="11" fill="#7c2d12">do wiązki zasilania radia</text>
+
+  
+  <polyline points="610,409 812.5,409 812.5,292" fill="none" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrow-red)" />
+  <rect x="678" y="397" width="66" height="22" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1" />
+  <text x="711" y="412" text-anchor="middle" font-size="11" font-weight="700" fill="#b91c1c">USB 5V</text>
+
+  
+  <polyline points="650,268 650,435 610,435" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 3" />
+  <circle cx="650" cy="268" r="3.5" fill="#334155" />
+  <text x="631" y="447" text-anchor="middle" font-size="10" fill="#475569">GND</text>
+</svg>

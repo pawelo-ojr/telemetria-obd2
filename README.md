@@ -51,7 +51,10 @@ wykorzystania bez zgody autora.
 └── docs/
     ├── ARCHITEKTURA.md
     ├── KONFIGURACJA.md
-    └── sample_data/telemetry_sample.csv
+    ├── dokumentacja_final.md
+    ├── dokumentacja_final.pdf
+    ├── sample_data/telemetry_sample.csv
+    └── zrzuty/
 ```
 
 ## Co zostało zaimplementowane
